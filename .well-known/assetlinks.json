@@ -1,1 +1,1 @@
-[]
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "io.github.sansoll.myfavorites", "sha256_cert_fingerprints": ["3B:96:AB:3C:6B:64:56:C8:75:1A:5D:A7:BA:77:56:47:47:26:28:74:C5:0A:8B:7C:E0:D8:0B:CF:D8:09:F2:80"]}}]
